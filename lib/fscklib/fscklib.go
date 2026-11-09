@@ -174,7 +174,7 @@ func (c Config) Check(ctx context.Context, origin string) (r Result, _ error) {
 	r.UniqueData = uniq.Len()
 	r.NumLost = lost.Len()
 	r.Elapsed = time.Since(start)
-	c.pprintf("%s: %d objects: %d files (%d unique, %.1f%%), %d blocks (%d unique, %.1f%%), "+
+	c.eprintf("%s: %d objects: %d files (%d unique, %.1f%%), %d blocks (%d unique, %.1f%%), "+
 		"%d lost, %d errors\n",
 		value.Cond(r.NumErrors == 0 && r.NumLost == 0, "✅ OK", "❌ FAILED"),
 		r.TotalObjects, r.TotalFiles, r.UniqueFiles, percent(r.UniqueFiles, r.TotalFiles),
