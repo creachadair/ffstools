@@ -11,7 +11,7 @@ require (
 	github.com/creachadair/chirpstore v0.0.0-20261111220910-aa77c34628ae
 	github.com/creachadair/command v0.2.13
 	github.com/creachadair/ffs v0.18.6
-	github.com/creachadair/ffuse v0.0.0-20261023002525-c7c241721c09
+	github.com/creachadair/ffuse v0.0.0-20261201194445-ae6bb9c9a246
 	github.com/creachadair/flax v0.1.0
 	github.com/creachadair/gcsstore v0.0.0-20261117165327-ecd85fcce5ad
 	github.com/creachadair/getpass v0.4.0
@@ -23,7 +23,7 @@ require (
 	github.com/creachadair/s3store v0.0.0-20261122071711-e19ebc760e86
 	github.com/creachadair/taskgroup v0.14.5
 	github.com/fortytw2/leaktest v1.3.0
-	github.com/hanwen/go-fuse/v2 v2.12.1
+	github.com/hanwen/go-fuse/v3 v3.0.0-rc1
 	github.com/klauspost/compress v1.20.5
 	github.com/pkg/xattr v0.4.12
 	golang.org/x/crypto v0.59.0

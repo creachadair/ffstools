@@ -104,8 +104,8 @@ github.com/creachadair/command v0.2.13 h1:AfPgZCQebSDxaH9ouAW5kefyHel4OAO17yxffM
 github.com/creachadair/command v0.2.13/go.mod h1:NngN5vztfAlswH/7YjwU3IBEgKXby/LyaLGhBJyk360=
 github.com/creachadair/ffs v0.18.6 h1:RLSC0pJB1exB03Hfs7DwPDpZd+Eqv6Nu0CZ2n+K8FwI=
 github.com/creachadair/ffs v0.18.6/go.mod h1:B/AMRpNQQvl0SNDMbGEAktI+SnlGUugfbzI+gbc3/Eg=
-github.com/creachadair/ffuse v0.0.0-20261023002525-c7c241721c09 h1:lykaHyddX6hbV7bDOnYXsuWjr4KVtI/H7GHUbI7S/OA=
-github.com/creachadair/ffuse v0.0.0-20261023002525-c7c241721c09/go.mod h1:Mm1RXiTtzn8daq2y76SalwQ0eH0jx94vAY3bGX6Fi9E=
+github.com/creachadair/ffuse v0.0.0-20261201194445-ae6bb9c9a246 h1:wAeQd92i6pciZD6RTygcVFsDwjp+JEcpi13nqA1WZb8=
+github.com/creachadair/ffuse v0.0.0-20261201194445-ae6bb9c9a246/go.mod h1:olMBXAN4uT3UNI68RSbe4ZmggQsbz4qYZJ7ZUQGRKPY=
 github.com/creachadair/flax v0.1.0 h1:smGIMMdPK21WiN2hwHE8FqdfkfSaIEZGpZyEnPa5jsU=
 github.com/creachadair/flax v0.1.0/go.mod h1:F1PML0JZLXSNDMNiRGK2yjm5f+L9QCHchyHBldFymj8=
 github.com/creachadair/gcsstore v0.0.0-20261117165327-ecd85fcce5ad h1:GJ1K1Q38jscJuQ6ruOlu6CVJLivVSr5w0ZVuREdej5I=
@@ -184,8 +184,8 @@ github.com/googleapis/enterprise-certificate-proxy v0.3.25 h1:n/6K8rCcoQQjGZ+o5i
 github.com/googleapis/enterprise-certificate-proxy v0.3.25/go.mod h1:hEjCmnoakQzv5ImLUp6alkY7XgLlNoAxwTXmhHHNIsI=
 github.com/googleapis/gax-go/v2 v2.27.0 h1:qe2iQOUzxb3fd6x6ewpIEixPQhJ+0Ihc/RRZhKA/2g0=
 github.com/googleapis/gax-go/v2 v2.27.0/go.mod h1:RofiqDw3ehcG4L0H1zO3D2Itpwd3/uS/7wdmbNDF1DE=
-github.com/hanwen/go-fuse/v2 v2.12.1 h1:b6NXOPCraS9NvN4vtHZXDN1nsNKdoDlyafWxWnuO30Q=
-github.com/hanwen/go-fuse/v2 v2.12.1/go.mod h1:Jhm1VRAQoI4MYiawzVhc0K3StCLBob07TTT37CwmNpM=
+github.com/hanwen/go-fuse/v3 v3.0.0-rc1 h1:VphhGKs7cQm2gPznBlNeuvixrXHwZ9UEUkWaH/xeKg0=
+github.com/hanwen/go-fuse/v3 v3.0.0-rc1/go.mod h1:SCxRJRFctAhRS3Pv+W41hSqeqBHXB8PysC39x97gCmY=
 github.com/kisielk/errcheck v1.5.0/go.mod h1:pFxgyoBC7bSaBwPgfKdkLd5X25qrDl4LWUI2bnpBCr8=
 github.com/kisielk/gotool v1.0.0/go.mod h1:XhKaO+MFFWcvkIS/tQcRk01m1F5IRFswLeQ+oQHNcck=
 github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
