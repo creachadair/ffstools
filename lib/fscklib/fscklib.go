@@ -166,7 +166,7 @@ func (c Config) Check(ctx context.Context, origin string) (r Result, _ error) {
 	}
 	r.TotalObjects = done.Len() + uniq.Len() // N.B. unique includes the index, if there was one
 	if c.ComputeDataSize {
-		c.pprintf("▷ total data size: %s, %s (%.1f%%)\n",
+		c.eprintf("▷ total data size: %s, %s (%.1f%%)\n",
 			formatBytes(r.TotalDataBytes, "bytes"), formatBytes(r.UniqueDataBytes, "unique"),
 			percent(r.UniqueDataBytes, r.TotalDataBytes))
 	}
