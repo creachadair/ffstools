@@ -900,7 +900,7 @@ func runScan(env *command.Env, sourceKeys ...string) error {
 		fmt.Fprintf(env, "Found %d reachable objects (%d roots, %d files, %d blobs) [%v elapsed]\n",
 			worklist.Len(), stats.NumRoots, stats.NumFiles, stats.NumBlobs, time.Since(scanStart).Round(time.Millisecond))
 
-		if scanFlags.Keys {
+		if scanFlags.Keys || scanFlags.Type {
 			for chunk := range worklist.Chunks(256) {
 				for _, key := range chunk {
 					if scanFlags.Type {
