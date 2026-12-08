@@ -74,7 +74,7 @@ the address or an @tag from the configuration file.
 			Name:  "cas-put",
 			Usage: "[<path>]",
 			Help:  "Write a content-addressed blob to the store.",
-			Run:   command.Adapt(casPutCmd),
+			Run:   casPutCmd,
 		},
 		{
 			Name:  "has",
