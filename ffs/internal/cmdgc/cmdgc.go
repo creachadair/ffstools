@@ -90,7 +90,9 @@ store without roots.
 			var idxs []*index.Index
 			scanner := scanlib.NewScanner(s.Files())
 			fmt.Fprintf(env, "Begin GC of %d objects from %d roots\n", n, len(keys))
-			dprintf(env, "Roots: %s\n", wrap(keys, 90, "  ", ", "))
+			if len(keys) > 0 {
+				dprintf(env, "Roots: %s\n", wrap(keys, 90, "  ", ", "))
+			}
 
 			// Mark phase: Scan all roots.
 			for _, key := range keys {
