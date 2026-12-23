@@ -348,13 +348,13 @@ func runShowObject(env *command.Env, storageKeys ...string) error {
 }
 
 var keyFlags struct {
-	To string `flag:"to,default=32,Convert keys to this format (raw, hex, 32, 64)"`
+	To string `flag:"to,default=32,Convert keys to this format (raw, hex, key, 32, 64)"`
 }
 
 func runKey(env *command.Env, keys ...string) error {
 	var formatKey func(string) string
 	switch strings.ToLower(keyFlags.To) {
-	case "hex", "16", "key16", "k16":
+	case "hex", "16", "key16", "k16", "b16":
 		formatKey = func(key string) string { return hex.EncodeToString([]byte(key)) }
 	case "32", "k32", "key32", "b32", "base32":
 		formatKey = filetree.FormatKey32
